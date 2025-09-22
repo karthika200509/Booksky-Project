@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>booksky</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+   
+</head>
+<body>
+    <div class="navbar">
+        <h1> booksky </h1>
+    </div>
+    <div class="container">
+        <div class="book-container">
+            <h2>Psycology of money</h2>
+            <h5>Morgan Housel, Melody Jefferson</h5>
+            <p>Housel begins by highlighting the profound impact of human psychology on financial decisions. Understanding one's own financial behaviors and biases is essential for effective money management. The book underscores the significance of patience and the power of compounding in building wealth over time.
+            </p>
+            <button onclick="deletebook(event)">Delete</button>
+        </div>
+      
+    </div>
+    <div class="popup-overlay"></div>
+    <div class="popup-box">
+        <h2>Add book</h2>
+        <form>
+            <input type="text" placeholder="book title" id="book-title-input">
+            <input type="text" placeholder="book author" id="book-author-input">
+            <textarea placeholder="shortdescription" id="book-description-input"></textarea>
+            <button id="add-book">ADD</button>
+            <button id="cancel-popup">CANCEL</button>
+        </form>
+    </div>
+    <button class="add-button" id="add-popup-button">+</button>
+<!-- this is used to link the script filemeans js file -->
+    <script src="script.js"></script>
+</body>
+</html>
